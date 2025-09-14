@@ -1,0 +1,21 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "TaxiGraph",
+            "request": "launch",
+            "mainClass": "com.boolean_brotherhood.public_transportation_journey_planner.Taxi.TaxiGraph",
+            "projectName": "Public_Transportation_Journey_Planner"
+        },
+        {
+            "type": "java",
+            "name": "Spring Boot-PublicTransportationJourneyPlannerApplication<Public_Transportation_Journey_Planner>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.boolean_brotherhood.public_transportation_journey_planner.PublicTransportationJourneyPlannerApplication",
+            "projectName": "Public_Transportation_Journey_Planner",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
